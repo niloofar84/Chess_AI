@@ -1,0 +1,348 @@
+{
+  "version": 2,
+  "wins": 0,
+  "losses": 2,
+  "draws": 0,
+  "history": [
+    {
+      "game_id": "1f538874-3bd7-4821-a903-58445303803d",
+      "result": "باخت",
+      "difficulty": "Hard",
+      "status": "Checkmate",
+      "date": "2026-12-19 22:30:58",
+      "ai_metrics": [
+        {
+          "move_number": 1,
+          "ply": 2,
+          "depth": 3,
+          "seconds": 0.22122200000012526,
+          "nodes": 1156
+        },
+        {
+          "move_number": 2,
+          "ply": 4,
+          "depth": 3,
+          "seconds": 0.4419987000001129,
+          "nodes": 2310
+        },
+        {
+          "move_number": 3,
+          "ply": 6,
+          "depth": 3,
+          "seconds": 0.4968418999997084,
+          "nodes": 2600
+        },
+        {
+          "move_number": 4,
+          "ply": 8,
+          "depth": 3,
+          "seconds": 1.4734705000009853,
+          "nodes": 7062
+        },
+        {
+          "move_number": 5,
+          "ply": 10,
+          "depth": 3,
+          "seconds": 0.384272699993744,
+          "nodes": 2734
+        },
+        {
+          "move_number": 6,
+          "ply": 12,
+          "depth": 3,
+          "seconds": 0.4011372000022675,
+          "nodes": 2710
+        },
+        {
+          "move_number": 7,
+          "ply": 14,
+          "depth": 3,
+          "seconds": 0.6175144000008004,
+          "nodes": 3173
+        },
+        {
+          "move_number": 8,
+          "ply": 16,
+          "depth": 3,
+          "seconds": 0.44026409999787575,
+          "nodes": 3155
+        },
+        {
+          "move_number": 9,
+          "ply": 18,
+          "depth": 3,
+          "seconds": 0.4304628999962006,
+          "nodes": 2808
+        },
+        {
+          "move_number": 10,
+          "ply": 20,
+          "depth": 3,
+          "seconds": 0.7112930000002962,
+          "nodes": 3540
+        },
+        {
+          "move_number": 11,
+          "ply": 22,
+          "depth": 3,
+          "seconds": 0.8672431000013603,
+          "nodes": 5064
+        },
+        {
+          "move_number": 12,
+          "ply": 24,
+          "depth": 3,
+          "seconds": 0.9105897999979788,
+          "nodes": 5688
+        },
+        {
+          "move_number": 13,
+          "ply": 26,
+          "depth": 3,
+          "seconds": 0.9269009999989066,
+          "nodes": 5840
+        },
+        {
+          "move_number": 14,
+          "ply": 28,
+          "depth": 3,
+          "seconds": 1.1216371999980765,
+          "nodes": 7275
+        },
+        {
+          "move_number": 15,
+          "ply": 30,
+          "depth": 3,
+          "seconds": 1.8507563999955892,
+          "nodes": 11427
+        },
+        {
+          "move_number": 16,
+          "ply": 32,
+          "depth": 3,
+          "seconds": 2.491251299994474,
+          "nodes": 13135
+        }
+      ]
+    },
+    {
+      "game_id": "08ae7fa9-2666-4f02-ba0e-b3f27e4efae6",
+      "result": "باخت",
+      "difficulty": "Easy",
+      "status": "Checkmate",
+      "date": "2026-12-19 22:32:41",
+      "ai_metrics": [
+        {
+          "move_number": 1,
+          "ply": 2,
+          "depth": 1,
+          "seconds": 0.00834430000395514,
+          "nodes": 42
+        },
+        {
+          "move_number": 2,
+          "ply": 4,
+          "depth": 1,
+          "seconds": 0.016420100000686944,
+          "nodes": 48
+        },
+        {
+          "move_number": 3,
+          "ply": 6,
+          "depth": 1,
+          "seconds": 0.020012300003145356,
+          "nodes": 71
+        },
+        {
+          "move_number": 4,
+          "ply": 8,
+          "depth": 1,
+          "seconds": 0.08711860000039451,
+          "nodes": 299
+        },
+        {
+          "move_number": 5,
+          "ply": 10,
+          "depth": 1,
+          "seconds": 0.04126820000237785,
+          "nodes": 150
+        },
+        {
+          "move_number": 6,
+          "ply": 12,
+          "depth": 1,
+          "seconds": 0.0941062999991118,
+          "nodes": 341
+        },
+        {
+          "move_number": 7,
+          "ply": 14,
+          "depth": 1,
+          "seconds": 0.09581899999466259,
+          "nodes": 391
+        },
+        {
+          "move_number": 8,
+          "ply": 16,
+          "depth": 1,
+          "seconds": 0.07746810000389814,
+          "nodes": 310
+        },
+        {
+          "move_number": 9,
+          "ply": 18,
+          "depth": 1,
+          "seconds": 0.06579729999793926,
+          "nodes": 240
+        },
+        {
+          "move_number": 10,
+          "ply": 20,
+          "depth": 1,
+          "seconds": 0.054727100003219675,
+          "nodes": 240
+        },
+        {
+          "move_number": 11,
+          "ply": 22,
+          "depth": 1,
+          "seconds": 0.06434319999971194,
+          "nodes": 242
+        },
+        {
+          "move_number": 12,
+          "ply": 24,
+          "depth": 1,
+          "seconds": 0.08538920000137296,
+          "nodes": 289
+        },
+        {
+          "move_number": 13,
+          "ply": 26,
+          "depth": 1,
+          "seconds": 0.1795187999960035,
+          "nodes": 708
+        },
+        {
+          "move_number": 14,
+          "ply": 28,
+          "depth": 1,
+          "seconds": 0.06144959999801358,
+          "nodes": 260
+        },
+        {
+          "move_number": 15,
+          "ply": 30,
+          "depth": 1,
+          "seconds": 0.2859461999978521,
+          "nodes": 815
+        },
+        {
+          "move_number": 16,
+          "ply": 32,
+          "depth": 1,
+          "seconds": 0.10714000000007218,
+          "nodes": 300
+        },
+        {
+          "move_number": 17,
+          "ply": 34,
+          "depth": 1,
+          "seconds": 0.047112600004766136,
+          "nodes": 223
+        },
+        {
+          "move_number": 18,
+          "ply": 36,
+          "depth": 1,
+          "seconds": 0.07431379999616183,
+          "nodes": 354
+        },
+        {
+          "move_number": 19,
+          "ply": 38,
+          "depth": 1,
+          "seconds": 0.05822669999906793,
+          "nodes": 284
+        },
+        {
+          "move_number": 20,
+          "ply": 40,
+          "depth": 1,
+          "seconds": 0.039402100002916995,
+          "nodes": 199
+        },
+        {
+          "move_number": 21,
+          "ply": 42,
+          "depth": 1,
+          "seconds": 0.06653979999828152,
+          "nodes": 222
+        },
+        {
+          "move_number": 22,
+          "ply": 44,
+          "depth": 1,
+          "seconds": 0.04793989999598125,
+          "nodes": 211
+        },
+        {
+          "move_number": 23,
+          "ply": 46,
+          "depth": 1,
+          "seconds": 0.12538439999480033,
+          "nodes": 387
+        },
+        {
+          "move_number": 24,
+          "ply": 48,
+          "depth": 1,
+          "seconds": 0.11202810000395402,
+          "nodes": 513
+        },
+        {
+          "move_number": 25,
+          "ply": 50,
+          "depth": 1,
+          "seconds": 0.0628906999991159,
+          "nodes": 271
+        },
+        {
+          "move_number": 26,
+          "ply": 52,
+          "depth": 1,
+          "seconds": 0.0596711000034702,
+          "nodes": 291
+        },
+        {
+          "move_number": 27,
+          "ply": 54,
+          "depth": 1,
+          "seconds": 0.02963090000412194,
+          "nodes": 158
+        },
+        {
+          "move_number": 28,
+          "ply": 56,
+          "depth": 1,
+          "seconds": 0.022216400000615977,
+          "nodes": 136
+        },
+        {
+          "move_number": 29,
+          "ply": 58,
+          "depth": 1,
+          "seconds": 0.026637299997673836,
+          "nodes": 152
+        },
+        {
+          "move_number": 30,
+          "ply": 60,
+          "depth": 1,
+          "seconds": 0.03631949999544304,
+          "nodes": 207
+        }
+      ]
+    }
+  ]
+}
